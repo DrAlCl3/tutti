@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 在电视上打开链接 -->
+    <string name="link_probe_title">在电视上打开链接</string>
+    <string name="link_probe_intro">像遥控器打开应用一样向电视发送应用链接，并反馈电视随后显示的画面，可用于测试应用支持哪些链接。</string>
+    <string name="link_probe_field">链接</string>
+    <string name="link_probe_send">发送至电视</string>
+    <string name="link_probe_result">结果</string>
+    <string name="link_probe_nothing_yet">尚未发送</string>
+    <string name="link_probe_watching">已发送，正在观察电视 %1$d 秒…</string>
+    <string name="link_probe_preset_detail">试试这个 YouTube 链接</string>
+    <string name="link_probe_no_app">未回报应用</string>
+    <string name="link_probe_invalid">未发送：链接需要包含协议头（如 https://）且不能有空格。</string>
+    <string name="link_probe_not_sent">未发送：电视遥控连接尚未就绪。</string>
+    <string name="link_probe_unobserved">已发送。电视未回报当前前台应用，请直接查看电视屏幕。</string>
+    <string name="link_probe_opened">已发送。电视当前显示：%1$s（此前：%2$s）。</string>
+    <string name="link_probe_same">已发送。%1$s 仍在台前。tutti 无法读取应用内部页面，请查看电视屏幕是否已跳转。</string>
+    <string name="link_probe_gone">已发送。电视当前未回报前台应用（此前：%1$s）。</string>
+</resources>

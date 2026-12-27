@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 布局文件导入导出 -->
+    <string name="settings_layout_file">布局文件</string>
+    <string name="layout_export">导出布局</string>
+    <string name="layout_export_detail">将底部栏、长按设置与左右手偏好导出为文件</string>
+    <string name="layout_import">导入布局</string>
+    <string name="layout_import_detail">从文件导入并替换当前布局</string>
+    <string name="layout_exported">布局已保存至文件。</string>
+    <string name="layout_exported_partial">布局已保存，部分快捷位无法写入文件。</string>
+    <string name="layout_export_failed">无法写入文件。</string>
+    <string name="layout_read_failed">无法读取文件。</string>
+    <string name="layout_not_a_layout">此文件不是有效的 tutti 布局文件。</string>
+    <string name="layout_too_large">文件过大，不是有效的布局文件。</string>
+    <string name="layout_from_future">此布局来自更新版本的 tutti，请先更新应用。</string>
+    <string name="layout_imported">布局已导入</string>
+    <string name="layout_replace_title">要替换当前布局吗？</string>
+    <string name="layout_replace">替换</string>
+    <string name="layout_cancel">取消</string>
+    <plurals name="layout_line_pins">
+        <item quantity="other">底部栏共 %d 个快捷位</item>
+    </plurals>
+    <plurals name="layout_line_spare">
+        <item quantity="other">暂存 %d 个快捷位</item>
+    </plurals>
+    <string name="layout_line_hand">惯用手：%1$s</string>
+    <string name="layout_hand_left">左手</string>
+    <string name="layout_hand_right">右手</string>
+    <string name="layout_line_labels">标签显示：%1$s</string>
+    <string name="layout_labels_icon">仅图标</string>
+    <string name="layout_labels_both">图标和名称</string>
+    <string name="layout_labels_name">仅名称</string>
+    <string name="layout_line_long_presses">长按操作：%1$s</string>
+    <string name="layout_none">无</string>
+    <string name="layout_line_scenes_shown">场景栏：显示</string>
+    <string name="layout_line_scenes_hidden">场景栏：隐藏</string>
+    <string name="layout_skip_scene">已跳过：快捷位“%1$s”关联的场景在此手机上不存在</string>
+    <string name="layout_skip_unreadable">已跳过：当前版本无法识别快捷位“%1$s”</string>
+    <string name="layout_skip_unreadable_place">已跳过：当前版本无法识别第 %1$d 槽位</string>
+    <string name="layout_skip_spare">已跳过：当前版本无法识别某个暂存快捷位</string>
+    <string name="layout_skip_long_press">已跳过：%1$s 的长按操作</string>
+</resources>

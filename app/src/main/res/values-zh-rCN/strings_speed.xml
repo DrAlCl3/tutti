@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 播放倍速 -->
+<resources>
+    <string name="playback_speed">倍速</string>
+    <string name="playback_speed_at">%1$s 倍速</string>
+    <string name="playback_speed_rate">%1$s×</string>
+    <string name="playback_speed_picker">播放倍速</string>
+    <string name="playback_speed_asking">正在询问电视…</string>
+    <string name="playback_speed_refused">此应用不支持调整播放倍速。</string>
+    <string name="playback_speed_no_session">当前没有通过 Cast 播放的内容。</string>
+</resources>

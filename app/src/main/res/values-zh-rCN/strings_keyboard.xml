@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keyboard_label_default">在电视上输入</string>
+    <string name="keyboard_paste">粘贴</string>
+    <string name="keyboard_dictate">语音听写</string>
+    <string name="keyboard_dictation_unavailable">此手机不支持语音听写</string>
+    <string name="keyboard_live">实时同步至电视</string>
+    <string name="keyboard_waiting">电视上尚未打开输入框</string>
+    <string name="keyboard_by_keys">逐键发送模式</string>
+    <string name="keyboard_waiting_hint">直接打字，或在电视上选中一个输入框</string>
+    <string name="keyboard_sent_closed">已发送 · 电视已关闭输入框</string>
+    <string name="keyboard_closed">电视已关闭输入框</string>
+    <string name="keyboard_enter">确认</string>
+    <string name="keyboard_move">在电视上移动光标</string>
+    <string name="keyboard_show">键盘</string>
+    <string name="keyboard_back">返回遥控器</string>
+    <string name="keyboard_clear">清空</string>
+    <string name="keyboard_undo">撤销</string>
+    <string name="keyboard_unreachable">%1$s 无法访问</string>
+    <string name="keyboard_volume">音量 %1$d</string>
+    <string name="keyboard_pad">操控区</string>
+    <string name="keyboard_tv_back">电视返回</string>
+    <string name="keyboard_return_banner">电视上已打开输入框</string>
+</resources>

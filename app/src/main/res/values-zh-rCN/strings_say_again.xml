@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 再听一遍 -->
+    <string name="say_again">再听一遍</string>
+    <string name="say_again_settings_group">再听一遍</string>
+    <string name="say_again_settings">回退时长</string>
+    <string name="say_again_settings_detail">在播放面板中点击“再听一遍”会回退此时长，期间临时开启字幕和回音壁语音模式，重播结束后自动恢复原状。</string>
+    <string name="say_again_seconds">%1$d 秒</string>
+    <string name="say_again_seconds_label">%1$d 秒</string>
+</resources>

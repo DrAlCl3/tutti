@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 操控区双指横向拖动 -->
+    <string name="pad_skip_back">后退</string>
+    <string name="pad_skip_forward">快进</string>
+    <string name="pad_skip_times">%1$s ×%2$d</string>
+    <!-- 圆形按键默认长按 -->
+    <string name="row_long_previous_app">上一个应用</string>
+    <string name="row_long_recent_apps">最近应用</string>
+    <string name="row_long_tv_input_menu">电视输入选择菜单</string>
+    <string name="row_long_default_said">长按：%1$s</string>
+    <string name="row_long_change">更改</string>
+    <string name="row_long_no_previous">暂无上一个应用</string>
+    <!-- 长按键盘键 -->
+    <string name="keyboard_long_paste">粘贴到电视</string>
+    <string name="keyboard_long_paste_empty">剪贴板为空</string>
+    <string name="keyboard_long_paste_no_field">电视上未打开文本输入框</string>
+    <string name="keyboard_long_paste_done">已粘贴到电视</string>
+    <!-- 手势说明 -->
+    <string name="gesture_pad_fling">惯性滚动</string>
+    <string name="gesture_pad_fling_detail">在触控板上快速滑动后松手，焦点会继续惯性步进并逐渐停下；轻触操控区即可停止。</string>
+    <string name="gesture_pad_two_horizontal">快退或快进</string>
+    <string name="gesture_pad_two_horizontal_detail">在触控板或方向键区域双指左右拖动，具体步长由电视上的应用决定。</string>
+    <string name="gesture_back_long">上一个应用</string>
+    <string name="gesture_back_long_detail">长按返回键可切回之前使用的应用；也可以在设置中更改为其他操作。</string>
+    <string name="gesture_home_long">最近应用</string>
+    <string name="gesture_home_long_detail">长按主页键打开应用面板（最近使用的置顶）；也可以更改为其他操作。</string>
+    <string name="gesture_keyboard_long">粘贴到电视</string>
+    <string name="gesture_keyboard_long_detail">长按键盘键可将手机剪贴板内容直接粘贴到电视当前打开的输入框中。</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 音效面板各项说明（参照索尼官方说明书） -->
+<resources>
+    <string name="sound_section_effects">音效</string>
+    <string name="sound_section_levels">音量微调</string>
+    <string name="explain_open">关于 %1$s</string>
+
+    <string name="explain_sound_field">开启回音壁的环绕声场效果；关闭则以原始声音播放。</string>
+    <string name="explain_voice">使电影和节目中的人声对白更加清晰。</string>
+    <string name="explain_night">适合夜间观影：柔化较大声响，低音量下也能听清细节。</string>
+    <string name="explain_auto_volume">均衡突如其来的音量变化，例如广告比正片更响的情况。</string>
+    <string name="explain_360">通过虚拟扬声器营造更宽广、更具包围感的 360 空间声场。</string>
+    <string name="explain_voice_zoom">搭配兼容的 BRAVIA 电视，可智能识别人声并单独提高或降低人声音量。</string>
+    <string name="explain_drc">缩小最大声与最小声之间的动态差距，让细微声音更易听清。自动：仅在片源要求时开启；开：始终开启；关：始终关闭。</string>
+    <string name="explain_imax">针对 IMAX Enhanced 内容还原创作者意图音效。“自动”则交由回音壁自行判断。</string>
+    <string name="explain_bass">提高或降低低音强度。</string>
+    <string name="explain_rear">调节后置环绕扬声器的音量（如已连接）。</string>
+    <string name="explain_voice_zoom_level">调节“语音缩放 3”对人声的增强或减弱幅度。</string>
+    <string name="explain_input">选择回音壁播放的音源：电视、HDMI 输入设备，或手机通过 Spotify Connect、蓝牙、AirPlay 推送的音频。</string>
+</resources>

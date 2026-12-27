@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 设置 › 自动化：来电暂停、按时段调节音效 -->
+    <string name="auto_title">自动化</string>
+    <string name="auto_calls">来电时自动暂停</string>
+    <string name="auto_calls_summary">手机响铃或通话开始时自动暂停电视。通话结束后，如果此前是由 tutti 暂停且仍停留在同一画面，则自动恢复播放并将回音壁音量淡入。</string>
+    <string name="auto_calls_why_title">允许检测通话状态？</string>
+    <string name="auto_calls_why">为在来电时自动暂停电视，tutti 需要 Android 电话权限。它仅读取响铃或通话状态，绝不读取号码或联系人。</string>
+    <string name="auto_calls_continue">继续</string>
+    <string name="auto_not_now">暂不</string>
+    <string name="auto_calls_refused">未授予电话权限时，tutti 无法感知来电。您可以随时在 Android 系统设置中允许。</string>
+    <string name="auto_calls_missing">开关已打开，但手机尚未授予 tutti 读取通话状态的权限。</string>
+    <string name="auto_allow">允许</string>
+    <string name="auto_open_settings">打开设置</string>
+    <string name="auto_night">按时段自动夜间音效</string>
+    <string name="auto_night_off_summary">在您设定的时间段内，自动为回音壁开启夜间模式与语音模式，并调低高音量保护阈值。</string>
+    <string name="auto_night_summary">%1$s 至 %2$s：开启夜间模式和语音模式，高音量保护阈值从 %4$d 降至 %3$d。时段结束后自动恢复（您手动改过的设置除外）。连接回音壁时生效。</string>
+    <string name="auto_night_summary_no_guard">%1$s 至 %2$s：开启夜间模式和语音模式。时段结束后自动恢复（您手动改过的设置除外）。连接回音壁时生效。</string>
+    <string name="auto_night_from">开始时间</string>
+    <string name="auto_night_until">结束时间</string>
+    <string name="auto_night_same">开始和结束时间相同，无法生效。请选择两个不同的时间。</string>
+</resources>

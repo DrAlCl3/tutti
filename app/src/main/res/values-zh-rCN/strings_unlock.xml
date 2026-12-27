@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 功能解锁清单 -->
+    <string name="unlock_entry">tutti 能做什么</string>
+    <string name="unlock_entry_progress">已完成 %1$d / %2$d · 下一步：%3$s</string>
+    <string name="unlock_entry_all">全部设置完成</string>
+    <string name="unlock_title">tutti 能做什么</string>
+    <string name="unlock_intro">电视连接后即可使用遥控器。下方每项设置只需在电视或 BRAVIA Connect 中完成一次，即可解锁更多功能。</string>
+    <string name="unlock_group_tv">电视</string>
+    <string name="unlock_group_bar">回音壁</string>
+    <string name="unlock_unlocks">解锁功能</string>
+    <string name="unlock_how">设置方法</string>
+    <string name="unlock_now">当前：%1$s</string>
+    <string name="unlock_expanded">已展开</string>
+    <string name="unlock_collapsed">已收起</string>
+
+    <string name="unlock_status_done">已完成</string>
+    <string name="unlock_status_todo">未设置</string>
+    <string name="unlock_status_attention">需要检查</string>
+    <string name="unlock_status_checking">正在检查…</string>
+    <string name="unlock_status_blocked">请先配对电视</string>
+    <string name="unlock_status_unknown">暂无法检测</string>
+
+    <string name="unlock_pair_title">电视遥控</string>
+    <string name="unlock_pair_gives">核心遥控功能：操控区、按键、键盘、语音以及查看屏幕当前应用。</string>
+    <string name="unlock_pair_how">1. 打开电视，并确保与手机在同一 Wi-Fi 下。\n2. 在 tutti 中搜索并选择你的电视。\n3. 输入电视屏幕上显示的配对码。</string>
+    <string name="unlock_pair_action">配对电视</string>
+    <string name="unlock_pair_again">重新配对</string>
+
+    <string name="unlock_ip_title">IP 控制</string>
+    <string name="unlock_ip_gives">调节电视设置（图像、音频输出、节电）、查看当前播放内容与输入源、获取电视应用列表与图标，以及唤醒完全关机的电视。</string>
+    <string name="unlock_ip_how">在电视上操作一次：设置 › 网络和互联网 › 家庭网络 › IP 控制。将其开启，鉴权设为“普通”或“普通和预共享密钥”。\n\n然后在 tutti 中点击“在电视上显示验证码”并输入 4 位数字；也可改用预共享密钥 (PSK)。</string>
+    <string name="unlock_ip_action">在电视上显示验证码</string>
+    <string name="unlock_ip_change">IP 控制…</string>
+    <string name="unlock_wake_ready">关机唤醒：已就绪。</string>
+    <string name="unlock_wake_pending">关机唤醒：电视下次开机时，tutti 会自动记录其硬件地址。</string>
+
+    <string name="unlock_start_title">远程启动</string>
+    <string name="unlock_start_gives">让电视在待机时保持网络连接，以便用 tutti 的电源键直接唤醒。</string>
+    <string name="unlock_start_how">在电视上进入：设置 → 网络和互联网 → 远程启动：开。\n\n唤醒指令通过 Wi-Fi 发送，手机须与电视在同一局域网内。开启后电视待机功耗会略有增加。</string>
+    <string name="unlock_start_unknown">tutti 通过 IP 控制读取此项状态。开启前请直接在电视菜单中确认。</string>
+    <string name="unlock_start_recheck">重新检查</string>
+
+    <string name="unlock_bar_title">回音壁</string>
+    <string name="unlock_bar_gives">音量条与静音、音效面板（声场、语音模式、夜间模式…）、场景联动回音壁，以及一键开关双设备。</string>
+    <string name="unlock_bar_how">1. 在 BRAVIA Connect 中为回音壁开启“外部控制”。\n2. 记下回音壁的 IP 地址（可在 BRAVIA Connect 或路由器中查看）。\n3. 在 tutti 中填入该地址添加回音壁。</string>
+    <string name="unlock_bar_action">添加回音壁</string>
+    <string name="unlock_bar_again">重新设置回音壁</string>
+
+    <string name="unlock_show_how">查看步骤</string>
+    <string name="intro_leave">退出引导</string>
+    <string name="unlock_tv_settings_more">查看 tutti 全部功能</string>
+
+    <!-- 高级（开发者模式） -->
+    <string name="technical_title">技术详情</string>
+    <string name="technical_entry_detail">IP 地址、连接状态及电视与回音壁回报的信息</string>
+    <string name="technical_tv">电视</string>
+    <string name="technical_bar">回音壁</string>
+    <string name="technical_app">tutti</string>
+    <string name="technical_identity_changes">电视身份变更记录</string>
+    <string name="technical_identity_none">无记录</string>
+    <string name="technical_identity_copy">复制身份变更记录</string>
+    <string name="technical_identity_copy_detail">仅含简短标签，不含地址或密钥</string>
+    <string name="technical_address">地址</string>
+    <string name="technical_remote_link">遥控连接 (6466)</string>
+    <string name="technical_rest_link">IP 控制 (REST)</string>
+    <string name="technical_psk">预共享密钥 (PSK)</string>
+    <string name="technical_psk_stored">已保存在本机</string>
+    <string name="technical_psk_none">无</string>
+    <string name="technical_mac">硬件地址 (MAC)</string>
+    <string name="technical_mac_learnt">已获取</string>
+    <string name="technical_mac_not_yet">尚未获取</string>
+    <string name="technical_remote_start">远程启动</string>
+    <string name="technical_on">开</string>
+    <string name="technical_off">关</string>
+    <string name="technical_unknown">未回报</string>
+    <string name="technical_model">型号</string>
+    <string name="technical_generation">接口代数</string>
+    <string name="technical_bar_link">控制连接 (33336)</string>
+    <string name="technical_bar_refused">回音壁拒绝的功能</string>
+    <string name="technical_none_device">未添加</string>
+    <string name="technical_version">版本</string>
+    <string name="technical_from">%1$s · %2$s</string>
+    <string name="technical_source_tcp">端口 33336</string>
+    <string name="technical_source_http">端口 54545</string>
+    <string name="technical_source_rest">IP 控制</string>
+    <string name="technical_asking">查询中…</string>
+    <string name="technical_refused">回音壁拒绝</string>
+    <string name="technical_needs_bar_link">需要控制连接 (33336)</string>
+    <string name="technical_http_no_answer">端口 54545 无响应</string>
+    <string name="technical_http_unavailable">此回音壁不支持</string>
+    <string name="technical_needs_psk">需要 IP 控制</string>
+    <string name="technical_not_listed">此电视未列出</string>
+    <string name="technical_no_answer">无响应</string>
+    <string name="technical_none_reported">无回报</string>
+    <string name="technical_supported_functions">支持的功能</string>
+    <string name="technical_bar_temperature">内部温度</string>
+    <string name="technical_bar_timezone">时区</string>
+    <string name="technical_bar_language">语言</string>
+    <string name="technical_bar_region">地区</string>
+    <string name="technical_bar_manufacturer">制造商</string>
+    <string name="technical_bar_name">名称</string>
+    <string name="technical_bar_tv_av_sync">电视输入音画同步</string>
+    <string name="technical_bar_network_mode">网络模式</string>
+    <string name="technical_bar_dhcp">DHCP</string>
+    <string name="technical_bar_connection_type">连接方式</string>
+    <string name="technical_bar_internet">互联网</string>
+    <string name="technical_bar_wifi">Wi-Fi 信号强度</string>
+    <string name="technical_bar_airplay">AirPlay 名称</string>
+</resources>

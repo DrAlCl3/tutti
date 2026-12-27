@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_share_language">zh</string>
+    <string name="watch_share">分享</string>
+    <string name="watch_share_title">分享当前播放内容</string>
+    <string name="watch_trakt">Trakt</string>
+    <string name="watch_justwatch">JustWatch</string>
+    <string name="watch_imdb">IMDb</string>
+    <string name="settings_title_links">影片链接</string>
+    <string name="settings_trakt_link">Trakt 按钮</string>
+    <string name="settings_trakt_link_detail">在播放面板中打开当前影片的 Trakt 页面（未知片名时打开 Trakt 首页）</string>
+    <string name="settings_justwatch_link">JustWatch 按钮</string>
+    <string name="settings_justwatch_link_detail">在播放面板中按您所在地区在 JustWatch 上搜索当前播放内容</string>
+    <string name="settings_imdb_link">IMDb 按钮</string>
+    <string name="settings_imdb_link_detail">在播放面板中打开当前影片的 IMDb 页面（未知片名时执行搜索）</string>
+</resources>

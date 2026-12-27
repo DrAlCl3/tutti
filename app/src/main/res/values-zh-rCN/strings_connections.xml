@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 连接状态面板 -->
+    <string name="conn_title">连接状态</string>
+    <string name="conn_target">遥控器当前控制：%1$s</string>
+    <string name="conn_device_targeted">%1$s，遥控器按键将发送至此设备</string>
+    <string name="conn_device_tv">电视</string>
+    <string name="conn_device_bar">回音壁</string>
+    <string name="conn_device_computer">电脑</string>
+    <string name="conn_line">%1$s · %2$s</string>
+    <string name="conn_line_said">%1$s，%2$s：%3$s</string>
+    <string name="conn_link_google_tv">Google TV</string>
+    <string name="conn_link_sony_ip">索尼 IP 控制</string>
+    <string name="conn_link_network">局域网</string>
+    <string name="conn_link_bluetooth">蓝牙</string>
+    <string name="conn_connected">已连接</string>
+    <string name="conn_connecting">正在连接…</string>
+    <string name="conn_reconnecting">正在重连…</string>
+    <string name="conn_standby">待机中</string>
+    <string name="conn_not_set_up">未设置</string>
+    <string name="conn_unreachable">无法访问</string>
+    <string name="conn_key_refused">密钥被拒绝</string>
+    <string name="conn_code_to_renew">验证码需更新</string>
+    <string name="conn_needs_pairing">需要重新配对</string>
+    <string name="conn_ready">就绪，控制时自动连接</string>
+    <string name="conn_not_paired">未配对</string>
+    <string name="conn_bluetooth_off">手机蓝牙已关闭</string>
+    <string name="conn_needs_permission">需要权限</string>
+    <string name="conn_busy">被其他应用占用：同一时间只能有一个应用充当键盘</string>
+    <string name="conn_not_added">未添加</string>
+    <string name="conn_moved">设备似乎更换了新 IP 地址</string>
+    <string name="conn_gives_google_tv">按键、键盘、应用</string>
+    <string name="conn_gives_sony_ip">图标、HDMI 输入、电视设置</string>
+    <string name="conn_gives_bar">音量、音效、电源</string>
+    <string name="conn_gives_bt_computer">按键、触控板、打字</string>
+    <string name="conn_gives_bt_tv">断网时提供按键、触控板和键盘</string>
+    <!-- 电视离线说明 -->
+    <string name="conn_note_tv_off_network">电视可能处于断网待机状态。如需随时唤醒，请在电视上开启“远程启动”：设置 › 网络和互联网 › 远程启动。</string>
+    <string name="conn_note_tv_remote_start_on">“远程启动”已开启，电视待机时也应可访问：请检查电源是否接通，且与手机在同一 Wi-Fi 下。</string>
+    <!-- 回音壁离线说明 -->
+    <string name="conn_note_bar_off_network">回音壁可能处于断网待机状态。请在 BRAVIA Connect 中开启回音壁的“网络/Bluetooth 待机”，并确保与手机在同一 Wi-Fi 下。</string>
+    <string name="conn_note_bar_standby_on">“网络/Bluetooth 待机”已开启，回音壁待机时也应可访问：请检查电源是否接通，且与手机在同一 Wi-Fi 下。</string>
+    <string name="conn_action_pair">配对</string>
+    <string name="conn_action_set_up">设置</string>
+    <string name="conn_action_add">添加</string>
+    <string name="conn_action_use_address">使用新地址</string>
+    <string name="conn_action_control">控制</string>
+    <string name="conn_action_devices">打开设备管理</string>
+    <!-- Android 17 局域网权限提示 -->
+    <string name="conn_banner_lan">在您允许之前，Android 会阻止 tutti 访问家庭局域网，期间电视和回音壁均无法响应。</string>
+    <string name="conn_action_lan_allow">允许</string>
+    <string name="conn_action_lan_open_settings">打开设置</string>
+</resources>

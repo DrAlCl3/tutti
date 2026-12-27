@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_tv_title">电视</string>
+    <string name="onboarding_ip">IP 地址</string>
+    <string name="onboarding_pair">配对</string>
+    <string name="onboarding_lan_only">仅限局域网地址（192.168…、10…、172.16–31…）</string>
+    <string name="onboarding_bar_title">回音壁</string>
+    <string name="onboarding_bar_body">在 BRAVIA Connect 中为回音壁开启“外部控制”，然后输入其 IP 地址。</string>
+    <string name="onboarding_add_bar">添加回音壁</string>
+    <string name="onboarding_psk_title">电视预共享密钥（可选）</string>
+    <string name="onboarding_psk_body">用于控制图像模式、音频输出和输入源。请在电视上设置：\n1. 设置 › 网络和互联网 › 家庭网络 › IP 控制。\n2. 鉴权设为“普通和预共享密钥”，并设置一个密钥。\n3. 设置 › 网络和互联网 › 远程设备设置 › 远程控制：开。</string>
+    <string name="onboarding_psk_field">预共享密钥 (PSK)</string>
+    <string name="onboarding_save">保存</string>
+    <string name="pairing_connecting">正在连接电视…</string>
+    <string name="pairing_look_at_tv">请看电视屏幕：上面会显示一个配对码。</string>
+    <string name="pairing_done">电视已配对</string>
+    <string name="pairing_unreachable">无法访问电视：请检查 IP 地址并确认电视已开机。</string>
+    <string name="pairing_unreachable_found">在此网络中找到了电视但无响应：请先打开电视，再进行配对。</string>
+    <string name="pairing_bad_code">配对码错误，请重新开始配对。</string>
+    <string name="pairing_refused">电视拒绝了配对请求。</string>
+    <string name="pairing_code_title">电视上显示的配对码</string>
+    <string name="pairing_code_retry">配对码不匹配，请核对后重试。</string>
+    <string name="progress_connecting">正在连接…</string>
+    <string name="progress_checking">正在检查…</string>
+    <string name="pairing_step_sending">正在发送…</string>
+    <string name="bar_added">回音壁已连接</string>
+    <string name="bar_add_unreachable">无法访问回音壁：请检查其 IP 地址，并确认已开启“外部控制”。</string>
+    <!-- 首次启动引导 -->
+    <string name="intro_welcome_title">你的客厅，\n一个遥控器就够了。</string>
+    <string name="intro_welcome_body">同时掌控 BRAVIA 电视与 Theatre 回音壁。全程局域网直连，无需账号。</string>
+    <string name="intro_start">开始设置</string>
+    <string name="intro_step_of">第 %1$d 步，共 %2$d 步</string>
+    <string name="intro_seg_tv">电视</string>
+    <string name="intro_seg_code">配对码</string>
+    <string name="intro_seg_bar">回音壁</string>
+    <string name="intro_seg_ready">完成</string>
+    <string name="intro_search_title">正在搜索电视…</string>
+    <string name="intro_search_body">请打开电视，并保持在同一 Wi-Fi 下。</string>
+    <string name="intro_searching">正在搜索…</string>
+    <plurals name="intro_search_found">
+        <item quantity="other">正在搜索… 已找到 %d 台</item>
+    </plurals>
+    <string name="intro_enter_ip">手动输入 IP 地址</string>
+    <string name="intro_ip_control_mode">使用索尼 IP 控制直连（IP + PSK）</string>
+    <string name="intro_ip_control_connect">通过 IP 控制连接</string>
+    <string name="intro_skip_tv">跳过电视（仅连接回音壁）</string>
+    <!-- Android 17 局域网权限 -->
+    <string name="intro_lan_title">允许访问家庭网络</string>
+    <string name="intro_lan_body">Android 17 默认禁止应用访问局域网。未授权时，tutti 将无法搜索或连接电视。</string>
+    <string name="intro_code_title">请看电视屏幕</string>
+    <string name="intro_code_body">电视上会显示 6 位配对码，请在此输入。</string>
+    <string name="intro_code_on_tv">配对码</string>
+    <string name="intro_code_count">%1$d / %2$d</string>
+    <string name="intro_code_sent">配对码已发送至电视</string>
+    <string name="intro_bar_title">添加 Bar 9 回音壁</string>
+    <string name="intro_bar_check_reach">回音壁可访问，外部控制已开启</string>
+    <string name="intro_bar_check_read">正在读取音效和设置</string>
+    <string name="intro_bar_check_ready">已就绪</string>
+    <string name="intro_skip">稍后再说</string>
+    <string name="intro_ready_title">全部就绪。</string>
+    <string name="intro_ready_paired">已配对</string>
+    <string name="intro_ready_connected">已连接</string>
+    <string name="intro_ready_not_added">未添加</string>
+    <string name="intro_open_remote">打开遥控器</string>
+    <string name="onboarding_psk_rule">1 至 32 位字母、数字或符号，需与电视上的设置完全一致。</string>
+    <string name="onboarding_psk_show">显示密钥</string>
+    <string name="onboarding_psk_hide">隐藏密钥</string>
+    <string name="onboarding_psk_remove">删除已保存的密钥</string>
+    <string name="onboarding_ip_invalid">请输入电视在家庭网络中的 IP 地址，例如 192.168.50.36。</string>
+</resources>

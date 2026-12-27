@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 息屏听音（画面关闭） -->
+    <string name="screen_off_title">画面关闭（息屏听音）</string>
+    <string name="screen_off_detail">适合听音乐或播客。再次点击即可恢复画面。</string>
+    <string name="screen_off_back">恢复画面</string>
+    <string name="screen_off_back_detail">电视当前处于画面关闭状态。</string>
+    <string name="screen_off_pin">固定到底部栏</string>
+    <string name="screen_off_picker">画面</string>
+    <string name="screen_off_scene_key">画面关闭</string>
+    <string name="screen_off_summary_on">画面关闭</string>
+    <string name="screen_off_summary_off">画面开启</string>
+    <!-- 柔和定时关机 -->
+    <string name="gentle_off_title">柔和定时关机</string>
+    <string name="gentle_off_detail">最后 2 分钟音量逐渐淡出，随后自动关闭电视和回音壁。</string>
+    <string name="gentle_off_minutes">%1$d 分钟</string>
+    <string name="gentle_off_minutes_label">%1$d 分钟后关机</string>
+    <string name="gentle_off_at">%1$s 关机</string>
+    <string name="gentle_off_left">剩余 %1$s · 点击取消</string>
+    <string name="gentle_off_card">%1$s 关机 · 剩余 %2$s</string>
+    <string name="gentle_off_cancel">取消</string>
+    <string name="gentle_off_late">关机时间可能会延迟几分钟</string>
+    <string name="gentle_off_allow">允许精确闹钟</string>
+    <string name="gentle_off_all_off">电视和回音壁已关机</string>
+    <string name="gentle_off_fading">正在渐弱音量并准备关机</string>
+    <string name="gentle_off_notification_text">最后 2 分钟音量将逐渐降低</string>
+    <string name="gentle_off_channel">定时关机</string>
+    <string name="gentle_off_channel_description">电视和回音壁自动关机前的倒计时。</string>
+    <string name="gentle_off_at_tomorrow">明天 %1$s 关机</string>
+    <string name="gentle_off_card_tomorrow">明天 %1$s 关机 · 剩余 %2$s</string>
+    <string name="gentle_off_span_hours">%1$d 小时 %2$02d 分</string>
+    <string name="gentle_off_menu">定时关机</string>
+    <string name="gentle_off_at_time">指定具体时间…</string>
+    <string name="gentle_off_at_time_label">在指定时间自动关机</string>
+    <string name="gentle_off_picker_title">关机时间</string>
+    <string name="gentle_off_picker_confirm">设定定时</string>
+    <string name="gentle_off_picker_preview">%1$s 后 · %2$s 开始渐弱音量</string>
+    <string name="gentle_off_picker_preview_tomorrow">明天 · %1$s 后 · %2$s 开始渐弱音量</string>
+    <string name="gentle_off_too_soon">请至少选择 2 分钟后的时间，以便音量平稳淡出。</string>
+</resources>

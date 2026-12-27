@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 索尼 IP 控制 -->
+    <string name="ipc_action">IP 控制</string>
+    <string name="ipc_title">IP 控制</string>
+    <string name="ipc_gives">允许 tutti 读取和更改电视设置、查看当前播放内容，并从关机状态唤醒电视。</string>
+    <string name="ipc_recommended">推荐</string>
+    <string name="ipc_code_choice">使用电视上显示的验证码</string>
+    <string name="ipc_code_choice_detail">电视会显示 4 位数字验证码，在此输入即可，无需在电视菜单里手动设置密钥。</string>
+    <string name="ipc_psk_choice">改用预共享密钥 (PSK)</string>
+    <string name="ipc_needs">需要在电视上开启“IP 控制”，并将鉴权设为“普通”或“普通和预共享密钥”。路径：设置 › 网络和互联网 › 家庭网络 › IP 控制 › 鉴权（不同型号菜单表述可能略有差异）。</string>
+    <string name="ipc_now_code">已通过电视验证码完成设置。</string>
+    <string name="ipc_now_psk">已通过预共享密钥 (PSK) 完成设置。</string>
+    <string name="ipc_now_renew">电视不再接受当前验证码，请重新获取。</string>
+    <string name="ipc_show_code">在电视上显示验证码</string>
+    <string name="ipc_asking">正在向电视请求验证码…</string>
+    <string name="ipc_enter_code">请输入电视上显示的验证码</string>
+    <string name="ipc_code_field">4 位验证码</string>
+    <string name="ipc_code_rule">4 位数字，与电视屏幕上显示的一致。</string>
+    <string name="ipc_send">确认</string>
+    <string name="ipc_sending">正在验证…</string>
+    <string name="ipc_another_code">重新显示验证码</string>
+    <string name="ipc_wrong_code">验证码不匹配，请核对电视屏幕后重试。</string>
+    <string name="ipc_done">设置完成：IP 控制已开启，tutti 将自动续期访问权限。</string>
+    <string name="ipc_close">关闭</string>
+    <string name="ipc_retry">重试</string>
+    <string name="ipc_failed_no_tv">请先添加电视。</string>
+    <string name="ipc_failed_unreachable">电视无响应。请确认电视已开机，且与手机在同一网络下。</string>
+    <string name="ipc_failed_not_enabled">电视有响应但未提供验证码。请确认已开启 IP 控制，且鉴权设为“普通”或“普通和预共享密钥”。</string>
+    <string name="ipc_failed_screen_off">电视屏幕处于关闭状态，无法显示验证码。请打开电视后重试。</string>
+    <string name="ipc_failed_certificate">电视的安全证书已变更，请重新配对以信任该设备。</string>
+    <string name="ipc_failed_other">操作未成功，请重试或改用预共享密钥 (PSK)。</string>
+    <string name="ipc_row_renew">IP 控制：验证码需更新</string>
+    <string name="ipc_renew_action">更新验证码</string>
+    <string name="intro_ready_code">图像与音频输出：使用电视显示的验证码开启 IP 控制。</string>
+    <string name="technical_ip_code">IP 控制验证码</string>
+    <string name="technical_ip_code_renew">已拒绝，需更新</string>
+    <string name="technical_ip_code_stored">凭证已保存在此手机</string>
+    <string name="technical_ip_code_none">无</string>
+</resources>

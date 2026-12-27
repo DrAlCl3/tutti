@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_button">按住对电视说话</string>
+    <string name="voice_listening">正在聆听… 松开发送</string>
+    <string name="voice_release_to_cancel">松开取消</string>
+    <string name="voice_hold_hint">按住麦克风按钮即可对电视说话</string>
+    <string name="voice_capped">最长 15 秒：已发送</string>
+    <string name="voice_not_connected">无法访问电视：语音功能需要保持连接</string>
+    <string name="voice_unsupported">此电视不支持接收来自 tutti 的语音，已为您打开电视搜索</string>
+    <string name="voice_no_reply">语音助手未响应：请重试，或使用原装遥控器麦克风</string>
+    <string name="voice_disconnected">说话期间与电视断开连接</string>
+    <string name="voice_mic_unavailable">手机麦克风不可用</string>
+    <string name="voice_permission_title">使用麦克风</string>
+    <string name="voice_permission_rationale">为与电视语音助手对话，tutti 仅在您按住按钮期间通过局域网将语音发送给电视，不会进行任何录音留存。</string>
+    <string name="voice_permission_continue">继续</string>
+    <string name="voice_permission_not_now">暂不</string>
+    <string name="voice_permission_denied">麦克风权限被拒绝：请在手机设置中允许</string>
+    <!-- 无障碍 TalkBack 语音切换 -->
+    <string name="voice_action_start">开始说话</string>
+    <string name="voice_action_send">发送至电视</string>
+    <string name="voice_action_cancel">取消发送</string>
+</resources>

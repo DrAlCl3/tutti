@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_entry">关于 tutti</string>
+    <string name="about_entry_detail">设计理念、致谢与版本信息</string>
+    <string name="about_title">关于 tutti</string>
+    <string name="about_tagline">一个遥控器，掌控整个客厅。</string>
+    <string name="about_what">tutti 是一款专为索尼 BRAVIA 电视和 BRAVIA Theatre 回音壁打造的遥控器，旨在日常替代 BRAVIA Connect。</string>
+    <string name="about_scope">功能分工</string>
+    <string name="about_does_title">在 tutti 中完成</string>
+    <string name="about_does">遥控操作、输入源与应用切换、电视画质与声音设置、回音壁音量与音效、场景模式，以及控制连接到电视的电脑。</string>
+    <string name="about_stays_title">留给 BRAVIA Connect</string>
+    <string name="about_stays">房间声场校准、中置声场同步、扬声器摆位以及需要登录索尼账号的功能：tutti 不登录索尼账号，需要时会直接跳转至 BRAVIA Connect。</string>
+    <string name="about_approach">设计理念</string>
+    <string name="about_local_title">纯局域网直连</string>
+    <string name="about_local">tutti 仅通过家庭局域网与电视和回音壁通信。无需账号，数据绝不离开客厅。</string>
+    <string name="about_pinned_title">校验电视身份</string>
+    <string name="about_pinned">tutti 会记住电视的安全证书身份。相同密钥续签的 HTTPS 证书可无缝工作；若密钥变更则会拒绝连接，直到重新配对。</string>
+    <string name="about_secrets_title">密钥仅存本机</string>
+    <string name="about_secrets">配对密钥使用 Android Keystore 加密存储，且不参与任何云备份。</string>
+    <string name="about_verified_title">实测验证，绝不猜测</string>
+    <string name="about_verified">每一项协议细节均经过验证后才启用。</string>
+    <string name="about_colour_title">不单靠颜色区分状态</string>
+    <string name="about_colour">任何状态都不只依赖颜色表达，始终配合形状、图标或文字说明。</string>
+    <string name="about_motion_title">尊重系统动效设置</string>
+    <string name="about_motion">当 Android 系统关闭动画时，tutti 也会保持静止过渡。</string>
+    <string name="about_made">作者：Erwann Mest</string>
+    <string name="about_made_detail">基于 MIT 许可证开源。</string>
+    <string name="about_source">源代码</string>
+    <string name="about_source_detail">github.com/kud/tutti</string>
+    <string name="about_credits">致谢</string>
+    <string name="about_credit_atv">androidtv-remote</string>
+    <string name="about_credit_atv_detail">由 louis49 开发（MIT 许可），提供 Android TV Remote v2 协议支持。</string>
+    <string name="about_credit_bar">bravia-quad-homeassistant</string>
+    <string name="about_credit_bar_detail">MIT 许可，为回音壁控制协议提供了参考。</string>
+    <string name="about_trademarks">Sony、BRAVIA 和 Google TV 为各自所有者的商标。tutti 与索尼公司无任何关联。</string>
+    <string name="about_version">版本</string>
+    <string name="about_version_detail">%1$s (%2$d)</string>
+</resources>

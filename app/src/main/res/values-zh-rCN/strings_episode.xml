@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 剧集结束自动关机 -->
+    <string name="gentle_off_episode">本集结束时</string>
+    <string name="gentle_off_episode_label">在本集播放结束时关机，最后两分钟渐弱音量</string>
+    <string name="gentle_off_episode_running">本集结束时关机</string>
+    <string name="gentle_off_episode_left">约 %1$s，剩余 %2$s。会随暂停和快进自动顺延，点击取消。</string>
+    <string name="gentle_off_episode_notification">跟随本集进度：暂停或快进会自动调整关机时间</string>
+</resources>

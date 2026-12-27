@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_tile_label">电视 + 回音壁</string>
+    <string name="quick_widget_label">快捷遥控</string>
+    <string name="quick_widget_description">当前内容、播放/暂停、场景与音量</string>
+
+    <string name="quick_status_connected">已连接</string>
+    <string name="quick_status_disconnected">未连接</string>
+    <string name="quick_status_off">已关机</string>
+    <string name="quick_status_muted">已静音</string>
+    <!-- 尚未配置任何设备时的小组件与浮层提示 -->
+    <string name="quick_status_set_up">打开 tutti 添加电视</string>
+    <string name="quick_volume_value">音量 %1$d</string>
+    <string name="quick_scene_active">%1$s，已启用</string>
+    <string name="quick_scene_modified">%1$s · 已微调</string>
+
+    <string name="quick_action_volume_down">减小音量</string>
+    <string name="quick_action_volume_up">增大音量</string>
+    <string name="quick_action_mute">静音</string>
+    <string name="quick_action_unmute">取消静音</string>
+    <string name="quick_action_play_pause">播放/暂停</string>
+    <string name="quick_action_power">电源</string>
+    <string name="quick_action_open_app">打开遥控器</string>
+    <!-- 锁屏浮层提示 -->
+    <string name="quick_locked_hint">解锁后可使用电源和场景</string>
+    <string name="quick_volume_slider">回音壁音量</string>
+    <!-- 未获取到音量值时的提示 -->
+    <string name="quick_volume_unknown">尚未回报音量</string>
+
+    <string name="quick_notification_channel">快捷遥控</string>
+    <string name="quick_notification_channel_description">电视开机时在 Android 媒体播放器中显示：当前画面、上一个、播放/暂停、下一个和静音。</string>
+    <string name="quick_notification_previous">上一个</string>
+    <string name="quick_notification_next">下一个</string>
+    <string name="quick_notification_mute">静音</string>
+    <string name="quick_notification_unmute">取消静音</string>
+    <string name="quick_notification_play_pause">播放/暂停</string>
+    <!-- 仅展开通知可见，需先解锁 -->
+    <string name="quick_notification_turn_off">关机</string>
+    <string name="quick_level_bar">回音壁音量 %1$d</string>
+    <string name="quick_level_tv">电视音量 %1$d</string>
+    <string name="quick_level_bar_muted">回音壁已静音</string>
+    <string name="quick_level_tv_muted">电视已静音</string>
+
+    <string name="quick_pref_notification_title">媒体控制</string>
+    <string name="quick_pref_notification_summary">电视开机时在 Android 媒体播放器及锁屏上显示控制栏：上一个、播放/暂停、下一个和静音，解锁后还可直接关机。同时可用手机音量键调节回音壁或电视音量。</string>
+    <string name="quick_pref_notification_denied">通知已在 Android 系统设置中被禁用</string>
+
+    <!-- 小组件预览示例 -->
+    <string name="quick_widget_preview_showing">YouTube · 影院</string>
+</resources>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 音量面板、高音量保护与今晚音量上限 -->
+    <string name="volume_open_sheet">精确音量</string>
+    <string name="volume_sheet_title">音量</string>
+    <string name="volume_sheet_now">当前 %1$d</string>
+    <string name="volume_sheet_now_unknown">尚未回报音量</string>
+    <string name="volume_sheet_new">目标音量</string>
+    <string name="volume_sheet_set">设为 %1$d</string>
+    <string name="volume_sheet_already">当前已是 %1$d</string>
+    <string name="volume_sheet_down">减 1 格</string>
+    <string name="volume_sheet_up">加 1 格</string>
+    <string name="volume_sheet_guard_note">超过 %1$d 时，tutti 会先询问确认。</string>
+    <string name="volume_sheet_unreachable">%1$s 无法访问，暂时无法调节音量。</string>
+    <string name="volume_sheet_no_bar">尚未添加回音壁：音量条与本面板用于控制回音壁。</string>
+    <string name="volume_presets_title">常用音量</string>
+    <string name="volume_preset_empty">将 %1$d 存到此处</string>
+    <string name="volume_preset_empty_unknown">空</string>
+    <string name="volume_preset_label">常用音量 %1$d</string>
+    <string name="volume_preset_replace">替换为 %1$d</string>
+    <string name="volume_preset_remove">移除</string>
+    <string name="volume_presets_hint">长按常用音量可替换或移除。</string>
+    <string name="volume_cap_title">今晚音量上限</string>
+    <string name="volume_cap_explain">在此之前，无论从何处调节（包括场景），音量都不会超过该上限。</string>
+    <string name="volume_cap_active">在 %2$s 前不超过 %1$d</string>
+    <string name="volume_cap_remove">取消上限</string>
+    <string name="volume_cap_level">上限</string>
+    <string name="volume_cap_down">降低上限</string>
+    <string name="volume_cap_up">提高上限</string>
+    <string name="volume_cap_one_hour">1 小时</string>
+    <string name="volume_cap_three_hours">3 小时</string>
+    <string name="volume_cap_until">直到 %1$s</string>
+    <string name="volume_cap_set">上限设为 %1$d</string>
+    <string name="volume_cap_scene">场景“%1$s”将音量上限设为 %2$d。</string>
+    <string name="volume_cec_cap_blocked">已阻止调高音量：当前启用了音量上限，且回音壁无响应。</string>
+    <string name="volume_guard_title">音量较高</string>
+    <string name="volume_guard_body">确认调高至 %1$d 以上？音量将变为 %2$d。</string>
+    <string name="volume_guard_go">调至 %1$d</string>
+    <string name="volume_guard_stay">保持 %1$d</string>
+    <string name="settings_guard">高音量保护</string>
+    <string name="settings_guard_summary">超过 %1$d 时应用内会先确认；小组件、通知栏和快捷设置磁贴会停在此上限。</string>
+    <string name="settings_guard_off_summary">已关闭：音量可直接调高至上限而无需确认。</string>
+    <string name="settings_guard_level">保护阈值</string>
+    <string name="settings_guard_level_value">%1$d / 100</string>
+    <string name="settings_guard_down">降低阈值</string>
+    <string name="settings_guard_up">提高阈值</string>
+    <string name="quick_guard_held">超过 %1$d：请打开 tutti</string>
+    <string name="quick_guard_held_short">应用外最高 %1$d</string>
+
+    <!-- 撤销上一个场景 -->
+    <string name="scene_applied">已应用“%1$s”</string>
+    <string name="scene_undo">撤销</string>
+    <string name="scene_undo_menu">撤销上一个场景</string>
+    <string name="scene_undone">已撤销“%1$s”</string>
+    <string name="scene_undone_generic">已撤销场景</string>
+    <string name="scene_undo_failed">撤销未完全完成：部分设置未能恢复</string>
+    <string name="scene_apply">应用</string>
+    <string name="scene_options">场景选项</string>
+
+    <!-- 电源面板的睡眠定时器 -->
+    <string name="power_sleep">睡眠定时器</string>
+    <string name="power_sleep_detail">每点一次切换下一档，电视屏幕会同步显示。</string>
+    <string name="power_sleep_down">IP 控制无响应</string>
+    <string name="power_sleep_standby">电视处于待机状态</string>
+    <string name="power_sheet_tv_solo">电视</string>
+    <string name="power_long_label_tv">关闭电视或设置睡眠定时器</string>
+</resources>

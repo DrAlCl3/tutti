@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 设置 › 同步 -->
+    <string name="sync_title">同步</string>
+    <string name="sync_line_off">已关闭</string>
+    <string name="sync_line_on">已开启</string>
+    <string name="sync_line_paused">已暂停</string>
+    <string name="sync_line_problem">无法访问同步文件</string>
+    <string name="sync_intro">让所有手机共享同一套配置。tutti 会将设置保存在单个文件中，您可以把它放在 Google Drive 或任意网盘应用的文件夹里，由该应用负责上传，tutti 本身不联网。</string>
+    <string name="sync_create">创建同步文件</string>
+    <string name="sync_create_detail">在第一台手机上操作：写入当前手机的设置</string>
+    <string name="sync_use_existing">使用已有同步文件</string>
+    <string name="sync_use_existing_detail">在第二台手机上选择已有文件以导入设置</string>
+    <string name="sync_auto">自动同步</string>
+    <string name="sync_auto_detail">修改设置后，以及打开或关闭 tutti 时自动同步</string>
+    <string name="sync_now">立即同步</string>
+    <string name="sync_now_detail">立即读取并更新一次同步文件</string>
+    <string name="sync_stop">停止同步</string>
+    <string name="sync_stop_detail">原同步文件会保留在原位</string>
+    <string name="sync_stop_title">要停止同步吗？</string>
+    <string name="sync_stop_body">同步文件会保留在原处，本机设置也会保留。之后随时可以重新关联该文件。</string>
+    <string name="sync_last">上次同步：%1$s</string>
+    <string name="sync_never">尚未同步</string>
+    <string name="sync_done">设置已同步。</string>
+    <string name="sync_failed">无法与同步文件完成同步。</string>
+    <string name="sync_problem_unreachable">问题：无法访问同步文件。请先打开您的网盘应用，再点击“立即同步”或重新选择文件。</string>
+    <string name="sync_problem_newer">问题：同步文件来自更新版本的 tutti，请先更新应用。</string>
+    <string name="sync_problem_not_ours">问题：这不是有效的 tutti 同步文件，请重新选择。</string>
+    <string name="sync_what_title">同步范围</string>
+    <string name="sync_synced">会同步的内容</string>
+    <string name="sync_synced_list">遥控器布局与底部栏、长按操作、场景、应用配置，以及偏好设置：主题、反馈、操控区模式、隐藏的应用、回音壁输入源名称、高音量保护与常用音量、暗房调暗。</string>
+    <string name="sync_local">仅保留在本机</string>
+    <string name="sync_local_list">设备与 IP 地址、电视与回音壁配对信息、电脑、引导状态、开发者模式、一次性提示、今晚音量上限。每台手机需单独与电视配对。</string>
+    <string name="sync_how">冲突处理方式</string>
+    <string name="sync_how_detail">若两台手机修改了同一项，以最新修改为准；布局、场景、应用配置与偏好设置各自作为整体同步。</string>
+    <string name="sync_place_title">同步位置</string>
+    <string name="sync_folder">选择文件夹</string>
+    <string name="sync_folder_detail">在每台手机上选择同一个文件夹，tutti 会使用其中的同步文件或自动新建。</string>
+    <string name="sync_change">更换同步位置</string>
+    <string name="sync_change_detail">选择新的文件夹或同步文件并导入其设置</string>
+    <string name="sync_problem_waiting">正在等待网盘应用完成上传，tutti 会在下次同步时重试。</string>
+</resources>

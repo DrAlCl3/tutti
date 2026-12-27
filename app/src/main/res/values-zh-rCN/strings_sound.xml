@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sound_title">音效</string>
+    <string name="sound_summary_plain">原声输出</string>
+    <string name="sound_reason_no_bar">尚未添加回音壁</string>
+    <string name="sound_reason_unreported">回音壁未回报状态</string>
+    <string name="sound_recalibrate">在 BRAVIA Connect 中重新校准</string>
+    <string name="state_auto">自动</string>
+    <!-- 回音壁拒绝切换某项音效磁贴时的提示 -->
+    <string name="sound_tile_failed">未生效 · 请重试</string>
+</resources>

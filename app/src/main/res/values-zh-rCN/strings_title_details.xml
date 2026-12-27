@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="details_label">影片详情</string>
+    <string name="details_imdb_rating">IMDb 评分 %1$s/10</string>
+    <string name="details_director">导演：%1$s</string>
+    <string name="details_episode">第 %1$d 季 第 %2$d 集</string>
+    <string name="details_cast">演职员</string>
+    <string name="settings_title_details">影片详情 (Cinemeta)</string>
+    <string name="settings_title_details_detail">在播放面板显示剧情简介、演员与评分。会将当前播放内容的 IMDb ID 发送至 Stremio 的 Cinemeta 目录</string>
+    <string name="details_offer">要在此显示演员表和剧情简介吗？这会将当前播放内容的 IMDb ID 发送至 Stremio 的 Cinemeta 目录。</string>
+    <string name="details_offer_enable">显示详情</string>
+    <string name="details_offer_decline">不了，谢谢</string>
+    <string name="settings_free_services">第三方服务</string>
+    <string name="settings_only_free">仅限自由/开源服务</string>
+    <string name="settings_only_free_detail">关闭下方所有访问非自由软件服务的选项，不会影响您的电视和回音壁</string>
+    <string name="settings_only_free_reason">开启“仅限自由/开源服务”时此项关闭</string>
+    <string name="settings_cast_artwork">Cast 媒体海报</string>
+    <string name="settings_cast_artwork_detail">显示正在播放内容的封面图，从电视提供的图片源（YouTube、Google、TMDB 或 Stremio）加载</string>
+</resources>

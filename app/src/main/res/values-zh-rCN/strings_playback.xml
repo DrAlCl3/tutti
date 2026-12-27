@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 播放控制与应用操作 -->
+    <string name="card_playback_open">播放控制</string>
+    <string name="card_app_actions_open">应用操作</string>
+    <string name="playback_label">播放</string>
+    <string name="playback_note">这些按键的具体行为取决于电视上当前运行的应用。</string>
+    <string name="sheet_key_tv_menu">已发送至电视，请使用操控区在电视菜单中选择。</string>
+    <string name="app_actions_label">应用操作</string>
+    <string name="app_actions_pin">固定到底部栏</string>
+    <string name="app_actions_pin_detail">选择要占用的快捷槽位</string>
+    <string name="app_actions_unpin">从底部栏移除</string>
+    <string name="app_actions_unpin_detail">释放第 %1$d 个槽位</string>
+    <string name="app_actions_hide">在应用列表中隐藏</string>
+    <string name="app_actions_hide_detail">可在“设置 → 应用”中重新显示</string>
+    <string name="app_actions_close">关闭电视上的所有应用</string>
+    <string name="app_actions_close_detail">会关闭全部后台应用，而不仅是当前应用</string>
+    <string name="app_actions_close_down">需要 IP 控制，但当前无响应</string>
+    <string name="app_actions_close_confirm_title">要关闭电视上的所有应用吗？</string>
+    <string name="app_actions_close_confirm_text">电视只能一次性关闭全部应用，包括 %1$s。</string>
+    <string name="app_actions_close_confirm">全部关闭</string>
+    <string name="timeline_label">播放进度</string>
+    <string name="timeline_spoken">第 %1$d / %2$d 分钟</string>
+    <string name="jog_name">飞梭转盘</string>
+    <string name="jog_label">转动以快进/快退</string>
+    <string name="jog_about">约 %1$s</string>
+    <string name="jog_none">不跳转</string>
+    <string name="jog_revealed">电视上已显示控制栏</string>
+    <plurals name="jog_jumps_forward">
+        <item quantity="other">向前跳 %1$d 次</item>
+    </plurals>
+    <plurals name="jog_jumps_back">
+        <item quantity="other">向后跳 %1$d 次</item>
+    </plurals>
+    <string name="shortcut_search_tv">搜索电视</string>
+    <string name="shortcut_search">搜索</string>
+    <string name="shortcut_subscriptions">订阅</string>
+    <string name="shortcut_history">历史记录</string>
+    <string name="shortcut_library">媒体库</string>
+</resources>

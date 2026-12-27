@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 将电脑投屏/显示到电视 -->
+    <string name="target_show_on_tv">在电视上显示</string>
+    <string name="devices_scene_name">在电视上看 %1$s</string>
+    <string name="devices_scene_add">添加场景“%1$s”</string>
+    <string name="devices_scene_added">“%1$s”已加入场景列表</string>
+</resources>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 手势一览 -->
+    <string name="gestures_title">手势</string>
+    <string name="gestures_open">手势</string>
+    <string name="gestures_intro">tutti 中的全部隐藏手势。每项手势都是快捷方式，对应功能在界面中也都有可见入口。</string>
+    <string name="gestures_surface_remote">遥控器顶部</string>
+    <string name="gestures_surface_pad">操控区</string>
+    <string name="gestures_surface_volume">音量条</string>
+    <string name="gestures_surface_keys">圆形按键</string>
+    <string name="gestures_surface_dock">底部栏</string>
+    <string name="gestures_surface_scenes">场景</string>
+    <string name="gestures_surface_sound">音效面板</string>
+    <string name="gestures_surface_sheets">其他面板</string>
+    <string name="gestures_surface_outside">应用外</string>
+    <string name="gestures_kind_long_press">长按</string>
+    <string name="gestures_kind_hold">按住</string>
+    <string name="gestures_kind_drag">拖动</string>
+    <string name="gestures_kind_swipe">滑动</string>
+    <string name="gestures_kind_two_finger_tap">双指轻点</string>
+    <string name="gestures_kind_two_finger_drag">双指拖动</string>
+    <string name="gestures_kind_tap">轻点</string>
+
+    <string name="gesture_power_long">选择要关闭的设备</string>
+    <string name="gesture_power_long_detail">长按电源键：可单独开关电视、回音壁或全部，还能关闭画面或设置定时关机（右上角 ⋮ 中也可进入）。</string>
+    <string name="gesture_now_showing_long">应用操作</string>
+    <string name="gesture_now_showing_long_detail">长按“电视当前画面”卡片：固定该应用，或一键关闭电视所有后台应用。</string>
+    <string name="gesture_pad_hold">连续移动</string>
+    <string name="gesture_pad_hold_detail">在触控板上滑动后不松手，方向键会持续重复触发。</string>
+    <string name="gesture_pad_long">长按确定键</string>
+    <string name="gesture_pad_long_detail">按住确定键或在触控板上按住不动：电视会收到原装遥控器式的长按确定，调出应用内选项菜单（例如在 YouTube 中进入频道）。</string>
+    <string name="gesture_pad_two_tap">播放或暂停</string>
+    <string name="gesture_pad_two_tap_detail">在触控板或方向键区域双指轻点。</string>
+    <string name="gesture_pad_two_vertical">调节回音壁音量</string>
+    <string name="gesture_pad_two_vertical_detail">在触控板或方向键区域双指上下拖动。</string>
+    <string name="gesture_volume_drag">拖动调音量</string>
+    <string name="gesture_volume_drag_detail">在音量条任意位置上下拖动。</string>
+    <string name="gesture_volume_hold">持续增减</string>
+    <string name="gesture_volume_hold_detail">按住 + 或 − 按钮，音量会连续步进调节。</string>
+    <string name="gesture_volume_number">精确音量</string>
+    <string name="gesture_volume_number_detail">轻点音量条上的数字：可设定精确音量、常用音量或今晚音量上限。</string>
+    <string name="gesture_key_long">自定义操作</string>
+    <string name="gesture_key_long_detail">长按主页、返回或播放键：执行您指定的操作；首次长按播放键时会提示设置。</string>
+    <string name="gesture_mic_hold">对电视说话</string>
+    <string name="gesture_mic_hold_detail">按住麦克风键说话，松开即可发送。</string>
+    <string name="gesture_pin_long">快捷位的第二操作</string>
+    <string name="gesture_pin_long_detail">按住快捷位：气泡会显示第二操作名称，进度环闭合时执行；提前松开则执行轻点操作。未设第二操作时会打开编辑页；也可从 ⋮ › 编辑底部栏 进入。</string>
+    <string name="gesture_dock_swipe">翻到下一页快捷位</string>
+    <string name="gesture_dock_swipe_detail">当底部栏有两页时，左右滑动即可翻页。</string>
+    <string name="gesture_scene_long">撤销、编辑或固定场景</string>
+    <string name="gesture_scene_long_detail">长按场景栏中的场景：撤销上次场景、编辑该场景或将其固定到底部栏。</string>
+    <string name="gesture_bar_input_long">输入源菜单</string>
+    <string name="gesture_bar_input_long_detail">长按回音壁输入源：重命名、隐藏或固定到底部栏。</string>
+    <string name="gesture_bluetooth_long">配对蓝牙设备</string>
+    <string name="gesture_bluetooth_long_detail">在回音壁输入源中长按“蓝牙”：使回音壁进入配对等待状态，连接手机或耳机。</string>
+    <string name="gesture_effect_long">固定音效开关</string>
+    <string name="gesture_effect_long_detail">长按音效面板中的任意开关磁贴，将其固定到底部栏。</string>
+    <string name="gesture_choice_long">固定选项</string>
+    <string name="gesture_choice_long_detail">长按 DRC 或 IMAX 选项，将其固定到底部栏。</string>
+    <string name="gesture_app_tile_long">固定应用</string>
+    <string name="gesture_app_tile_long_detail">在应用面板中长按任意应用。</string>
+    <string name="gesture_all_keys_long">固定按键</string>
+    <string name="gesture_all_keys_long_detail">在“全部按键”中长按任意按键以固定到底部栏。</string>
+    <string name="gesture_tv_setting_long">固定电视设置</string>
+    <string name="gesture_tv_setting_long_detail">在电视设置中长按某个图像模式或音频输出。</string>
+    <string name="gesture_keyboard_swipe">关闭键盘</string>
+    <string name="gesture_keyboard_swipe_detail">在键盘界面向下滑动。</string>
+    <string name="gesture_launcher_long">从桌面直达场景</string>
+    <string name="gesture_launcher_long_detail">长按手机桌面上的 tutti 图标：无需打开遥控器即可直接切换场景或打开键盘。</string>
+    <string name="gesture_tile_long">打开 tutti</string>
+    <string name="gesture_tile_long_detail">长按系统下拉栏中的快捷设置磁贴。</string>
+
+    <!-- 一次性提示 -->
+    <string name="hint_dismiss">知道了</string>
+    <string name="hint_long_press_pin">长按即可固定到底部栏。</string>
+    <string name="hint_bar_input_long">长按输入源可重命名、隐藏或固定。</string>
+    <string name="hint_gestures">点击 ? 可查看全部隐藏手势。</string>
+
+    <!-- 固定到底部栏 -->
+    <string name="pin_to_dock">固定到底部栏</string>
+    <string name="pin_to_dock_title">固定“%1$s”</string>
+    <string name="pinned_tag">已固定</string>
+
+    <!-- 回音壁输入源菜单 -->
+    <string name="bar_input_menu_title">%1$s</string>
+    <string name="bar_input_pair">配对蓝牙设备</string>
+    <string name="bar_input_pair_detail">让回音壁等待手机或耳机连接</string>
+    <string name="bar_input_rename">重命名</string>
+    <string name="bar_input_rename_detail">仅在 tutti 内生效，不改变回音壁本机名称</string>
+    <string name="bar_input_hide">隐藏</string>
+    <string name="bar_input_hide_detail">从列表中隐藏，可在“设置 › 回音壁”中恢复</string>
+    <string name="bar_input_pin_detail">在遥控器主界面一键直达</string>
+    <string name="bar_input_rename_title">重命名 %1$s</string>
+    <string name="bar_input_rename_reset">恢复原名</string>
+    <string name="save">保存</string>
+    <string name="bar_input_hidden_title">已隐藏的输入源</string>
+    <string name="bar_input_show">显示 %1$s</string>
+    <string name="bar_input_hidden_none">没有已隐藏的输入源</string>
+    <string name="bar_input_long_label">输入源菜单</string>
+
+    <!-- 桌面长按快捷方式 -->
+    <string name="shortcut_keyboard">键盘</string>
+    <string name="shortcut_keyboard_long">在电视上打字</string>
+    <string name="shortcut_scene_long">应用 %1$s</string>
+    <string name="shortcut_app_long">在电视上打开 %1$s</string>
+    <!-- 提示气泡 -->
+    <string name="hint_title">小提示：%1$s</string>
+    <string name="hint_close">关闭提示</string>
+    <string name="pin_done">已将“%1$s”固定到第 %2$d 槽位。</string>
+    <string name="pin_done_page">已将“%1$s”固定到第 %3$d 页第 %2$d 槽位。</string>
+    <string name="app_hidden">已在应用列表中隐藏“%1$s”。</string>
+    <string name="pin_undo">撤销</string>
+    <string name="hold_turn_on">打开 %1$s</string>
+    <string name="hold_turn_off">关闭 %1$s</string>
+</resources>
