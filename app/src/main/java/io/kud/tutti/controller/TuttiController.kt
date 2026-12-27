@@ -1374,6 +1374,15 @@ class TuttiController @Inject constructor(
                     // A reconnect may follow installs made meanwhile: ask for the app list again.
                     tvWasActive = false
                     learnMac(client, device.host)
+                    learnTvName(client, device.host)
+                    if (tv.value.settings.ircc.isEmpty()) {
+                        scope.launch {
+                            val codes = client.remoteControllerInfo().getOrNull().orEmpty()
+                            if (codes.isNotEmpty()) {
+                                tv.update { state -> state.copy(settings = state.settings.copy(ircc = codes)) }
+                            }
+                        }
+                    }
                     // A missed poll is a blip until PollMisses says otherwise: only a transport miss
                     // is tolerated; a pin mismatch or a refused cookie ends the loop at once.
                     var misses = 0
@@ -1449,6 +1458,26 @@ class TuttiController @Inject constructor(
                 }
             }
             is BraviaResult.Failure -> CookieRenewal.keepAfterUnreachable(current, refused, now)
+        }
+    }
+
+    /** Learns the TV's real model name (e.g. BRAVIA 9) over IP control when still using a placeholder name. */
+    private suspend fun learnTvName(client: BraviaClient, host: String) {
+        val currentName = store.devices.first().tv?.name
+        if (currentName != null && currentName != "BRAVIA 8" && currentName != "BRAVIA TV") return
+        val info = client.systemInformation().getOrNull() ?: return
+        val model = info.model?.trim().orEmpty()
+        val friendly = when {
+            model.contains("XR90", ignoreCase = true) -> "BRAVIA 9"
+            model.contains("XR80", ignoreCase = true) -> "BRAVIA 8"
+            model.contains("XR70", ignoreCase = true) -> "BRAVIA 7"
+            model.isNotEmpty() -> model
+            else -> info.name?.trim().orEmpty()
+        }
+        if (friendly.isEmpty() || friendly == currentName) return
+        store.updateDevices { devices ->
+            val current = devices.tv
+            if (current == null || current.host != host) devices else devices.copy(tv = current.copy(name = friendly))
         }
     }
 
@@ -1803,6 +1832,7 @@ class TuttiController @Inject constructor(
             }
             return
         }
+        if (sendIrccFallback(keyCode)) return
         val current = links.value
         AppLog.events.record(EventLog.Kind.KEY, "hold $keyCode not sent: remote ${current.tv}")
         mutableEvents.tryEmit(TuttiEvent.KeyNotSent(TvLinkRule.whileDown(current.tv, current.tvShown)))
@@ -1829,9 +1859,80 @@ class TuttiController @Inject constructor(
      */
     private suspend fun sendTvKey(keyCode: Int, long: Boolean): Boolean {
         if (atv.state.value.ready && (if (long) atv.longPress(keyCode) else atv.sendKey(keyCode))) return true
+        if (sendIrccFallback(keyCode)) return true
         val current = links.value
         mutableEvents.tryEmit(TuttiEvent.KeyNotSent(TvLinkRule.whileDown(current.tv, current.tvShown)))
         return false
+    }
+
+    /**
+     * Fallback to Sony IRCC over IP Control (PSK) when Google TV Remote v2 is not paired.
+     */
+    private suspend fun sendIrccFallback(keyCode: Int): Boolean {
+        val client = bravia ?: return false
+        if (links.value.rest != Link.ONLINE) return false
+        var codes = tv.value.settings.ircc
+        if (codes.isEmpty()) {
+            codes = client.remoteControllerInfo().getOrNull().orEmpty()
+            if (codes.isNotEmpty()) {
+                tv.update { state -> state.copy(settings = state.settings.copy(ircc = codes)) }
+            }
+        }
+        if (codes.isEmpty()) return false
+        val candidates = irccNamesFor(keyCode)
+        val match = candidates.firstNotNullOfOrNull { name ->
+            codes.firstOrNull { it.name.equals(name, ignoreCase = true) }?.value
+        } ?: return false
+        return client.sendIrcc(match) is BraviaResult.Ok
+    }
+
+    private fun irccNamesFor(keyCode: Int): List<String> = when (keyCode) {
+        V2Key.DPAD_UP -> listOf("Up")
+        V2Key.DPAD_DOWN -> listOf("Down")
+        V2Key.DPAD_LEFT -> listOf("Left")
+        V2Key.DPAD_RIGHT -> listOf("Right")
+        V2Key.DPAD_CENTER, V2Key.ENTER, V2Key.NUMPAD_ENTER -> listOf("Confirm", "Enter")
+        V2Key.BACK, V2Key.ESCAPE -> listOf("Return", "Exit")
+        V2Key.HOME -> listOf("Home")
+        V2Key.MENU -> listOf("Options", "ActionMenu", "TopMenu")
+        V2Key.VOLUME_UP -> listOf("VolumeUp")
+        V2Key.VOLUME_DOWN -> listOf("VolumeDown")
+        V2Key.VOLUME_MUTE -> listOf("Mute")
+        V2Key.POWER -> listOf("TvPower", "PowerOff", "WakeUp")
+        V2Key.MEDIA_PLAY_PAUSE -> listOf("Play", "Pause")
+        V2Key.MEDIA_PLAY -> listOf("Play")
+        V2Key.MEDIA_PAUSE -> listOf("Pause")
+        V2Key.MEDIA_STOP -> listOf("Stop")
+        V2Key.MEDIA_NEXT -> listOf("Next")
+        V2Key.MEDIA_PREVIOUS -> listOf("Prev")
+        V2Key.MEDIA_REWIND, V2Key.MEDIA_SKIP_BACKWARD -> listOf("Rewind")
+        V2Key.MEDIA_FAST_FORWARD, V2Key.MEDIA_SKIP_FORWARD -> listOf("Forward")
+        V2Key.CHANNEL_UP -> listOf("ChannelUp")
+        V2Key.CHANNEL_DOWN -> listOf("ChannelDown")
+        V2Key.TV_INPUT -> listOf("Input")
+        V2Key.TV_INPUT_HDMI_1 -> listOf("Hdmi1")
+        V2Key.TV_INPUT_HDMI_2 -> listOf("Hdmi2")
+        V2Key.TV_INPUT_HDMI_3 -> listOf("Hdmi3")
+        V2Key.TV_INPUT_HDMI_4 -> listOf("Hdmi4")
+        V2Key.INFO -> listOf("Display")
+        V2Key.GUIDE -> listOf("EPG", "GGuide")
+        V2Key.CAPTIONS -> listOf("ClosedCaption", "SubTitle")
+        V2Key.MEDIA_AUDIO_TRACK -> listOf("Audio")
+        V2Key.PROG_RED -> listOf("Red")
+        V2Key.PROG_GREEN -> listOf("Green")
+        V2Key.PROG_YELLOW -> listOf("Yellow")
+        V2Key.PROG_BLUE -> listOf("Blue")
+        V2Key.NUM_0 -> listOf("Num0")
+        V2Key.NUM_1 -> listOf("Num1")
+        V2Key.NUM_2 -> listOf("Num2")
+        V2Key.NUM_3 -> listOf("Num3")
+        V2Key.NUM_4 -> listOf("Num4")
+        V2Key.NUM_5 -> listOf("Num5")
+        V2Key.NUM_6 -> listOf("Num6")
+        V2Key.NUM_7 -> listOf("Num7")
+        V2Key.NUM_8 -> listOf("Num8")
+        V2Key.NUM_9 -> listOf("Num9")
+        else -> emptyList()
     }
 
     /** Replaces the TV field's text (each keystroke, live). */
@@ -3386,6 +3487,25 @@ class TuttiController @Inject constructor(
         val address = host.trim()
         if (!LanAddress.isPrivate(address)) return false
         scope.launch { store.updateDevices { it.copy(bar = BarDevice(address)) } }
+        return true
+    }
+
+    /**
+     * Configures the TV directly via Sony IP Control (IP + PSK), bypassing Google TV Remote v2 pairing.
+     */
+    fun configureTvIpControl(host: String, pskValue: String): Boolean {
+        val address = host.trim()
+        if (!LanAddress.isPrivate(address) || !PskRules.valid(pskValue)) return false
+        resetPairing()
+        scope.launch {
+            secure.setTvRestPin(null)
+            secure.setTvPsk(pskValue)
+            psk = secure.tvPsk()
+            pskSet.value = psk != null
+            if (psk != null) dropIpCookie()
+            store.updateDevices { it.copy(tv = (it.tv ?: TvDevice(address)).copy(host = address)) }
+            restart.update { it + 1 }
+        }
         return true
     }
 

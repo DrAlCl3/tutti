@@ -43,6 +43,9 @@
         <item quantity="other">Recherche… %d trouvées</item>
     </plurals>
     <string name="intro_enter_ip">Saisir l’adresse IP</string>
+    <string name="intro_ip_control_mode">Connexion par Contrôle IP Sony (IP + PSK)</string>
+    <string name="intro_ip_control_connect">Connecter via Contrôle IP</string>
+    <string name="intro_skip_tv">Passer la TV (Barre seule)</string>
     <string name="intro_lan_title">Autoriser le réseau domestique</string>
     <string name="intro_lan_body">Android 17 garde les apps hors du réseau local tant qu’elles ne sont pas autorisées. Sans ça, tutti ne peut ni trouver ni joindre la TV.</string>
     <string name="intro_code_title">Regardez la TV</string>
@@ -60,7 +63,7 @@
     <string name="intro_ready_connected">Connectée</string>
     <string name="intro_ready_not_added">Non ajoutée</string>
     <string name="intro_open_remote">Ouvrir la télécommande</string>
-    <string name="onboarding_psk_rule">De 8 à 32 lettres, chiffres ou symboles, exactement comme sur la TV.</string>
+    <string name="onboarding_psk_rule">De 1 à 32 lettres, chiffres ou symboles, exactement comme sur la TV.</string>
     <string name="onboarding_psk_show">Afficher la clé</string>
     <string name="onboarding_psk_hide">Masquer la clé</string>
     <string name="onboarding_psk_remove">Supprimer la clé enregistrée</string>

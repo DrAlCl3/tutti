@@ -253,6 +253,18 @@ fun OnboardingScreen(
                         },
                         failedHost = tvHost.takeIf { pairing is PairingUi.Failed && pairPressed },
                         onPair = pair,
+                        onIpControl = { host, psk ->
+                            if (controller.configureTvIpControl(host, psk)) {
+                                tvHost = host.trim()
+                                pairPressed = false
+                                step = IntroStep.BAR
+                            }
+                        },
+                        onSkipTv = {
+                            controller.resetPairing()
+                            pairPressed = false
+                            step = IntroStep.BAR
+                        },
                     )
                     IntroStep.CODE -> CodeStep(
                         pairing = pairing,
@@ -360,10 +372,15 @@ private fun SearchStep(
     failure: String?,
     failedHost: String?,
     onPair: (String) -> Unit,
+    onIpControl: (String, String) -> Unit,
+    onSkipTv: () -> Unit,
 ) {
     val reduced = LocalReducedMotion.current
     var manual by rememberSaveable { mutableStateOf(false) }
+    var ipControlMode by rememberSaveable { mutableStateOf(false) }
     var typed by rememberSaveable { mutableStateOf(initialHost) }
+    var psk by rememberSaveable { mutableStateOf("") }
+    var pskShown by remember { mutableStateOf(false) }
     var waited by remember { mutableStateOf(false) }
 
     val lan = rememberLanAsk(onGranted)
@@ -413,7 +430,7 @@ private fun SearchStep(
                     TvCard(tv, phaseFor(tv.host), failure.takeIf { failedHost == tv.host }, onPair = { onPair(tv.host) })
                 }
             }
-            if (manual) Column(Modifier.keepAboveIme(), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            if (manual || ipControlMode) Column(Modifier.keepAboveIme(), verticalArrangement = Arrangement.spacedBy(16.dp)) {
                 OutlinedTextField(
                     value = typed,
                     onValueChange = { typed = it.trim() },
@@ -429,14 +446,55 @@ private fun SearchStep(
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri),
                     modifier = Modifier.fillMaxWidth(),
                 )
-                ProgressButton(
-                    phase = phaseFor(typed),
-                    label = stringResource(R.string.onboarding_pair),
-                    onClick = { onPair(typed) },
-                    enabled = LanAddress.isPrivate(typed),
-                    pendingLabel = stringResource(R.string.progress_connecting),
-                    failureMessage = failure.takeIf { failedHost == typed && found.none { it.host == typed } },
-                )
+                if (ipControlMode) {
+                    val pskValid = io.kud.tutti.controller.PskRules.valid(psk)
+                    OutlinedTextField(
+                        value = psk,
+                        onValueChange = { psk = it },
+                        label = { Text(stringResource(R.string.onboarding_psk_field)) },
+                        singleLine = true,
+                        isError = psk.isNotEmpty() && !pskValid,
+                        supportingText = { Text(stringResource(R.string.onboarding_psk_rule)) },
+                        trailingIcon = {
+                            IconButton(onClick = { pskShown = !pskShown }) {
+                                Icon(
+                                    painterResource(if (pskShown) R.drawable.ic_visibility_off else R.drawable.ic_visibility),
+                                    contentDescription = stringResource(if (pskShown) R.string.onboarding_psk_hide else R.string.onboarding_psk_show),
+                                )
+                            }
+                        },
+                        visualTransformation = if (pskShown) VisualTransformation.None else PasswordVisualTransformation(),
+                        keyboardOptions = KeyboardOptions(keyboardType = if (pskShown) KeyboardType.Ascii else KeyboardType.Password),
+                        modifier = Modifier.fillMaxWidth(),
+                    )
+                    Button(
+                        onClick = { onIpControl(typed, psk) },
+                        enabled = LanAddress.isPrivate(typed) && pskValid,
+                        modifier = Modifier.fillMaxWidth().height(52.dp),
+                    ) {
+                        Text(stringResource(R.string.intro_ip_control_connect), style = MaterialTheme.typography.labelLarge)
+                    }
+                } else {
+                    ProgressButton(
+                        phase = phaseFor(typed),
+                        label = stringResource(R.string.onboarding_pair),
+                        onClick = { onPair(typed) },
+                        enabled = LanAddress.isPrivate(typed),
+                        pendingLabel = stringResource(R.string.progress_connecting),
+                        failureMessage = failure.takeIf { failedHost == typed && found.none { it.host == typed } },
+                    )
+                }
+            }
+            if (!ipControlMode) {
+                FilledTonalButton(
+                    onClick = {
+                        ipControlMode = true
+                        manual = true
+                    },
+                    modifier = Modifier.align(Alignment.CenterHorizontally),
+                ) {
+                    Text(stringResource(R.string.intro_ip_control_mode))
+                }
             }
             if (!manual) {
                 // Comes forward once the search has had its chance: tonal, where it was a text link.
@@ -447,6 +505,9 @@ private fun SearchStep(
                         TextButton(onClick = { manual = true }) { Text(stringResource(R.string.intro_enter_ip)) }
                     }
                 }
+            }
+            TextButton(onClick = onSkipTv, modifier = Modifier.align(Alignment.CenterHorizontally)) {
+                Text(stringResource(R.string.intro_skip_tv))
             }
         }
     }
@@ -860,7 +921,19 @@ private fun ReadyStep(state: TuttiUiState, controller: TuttiController, tvName: 
             Rise(1) {
                 Surface(shape = RoundedCornerShape(24.dp), color = colors.surfaceContainer) {
                     Column(Modifier.fillMaxWidth().padding(20.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                        DeviceRow(R.drawable.ic_tv, tvName, stringResource(R.string.intro_ready_paired), ok = state.devices.tv != null)
+                        val tv = state.devices.tv
+                        DeviceRow(
+                            R.drawable.ic_tv,
+                            tvName,
+                            when {
+                                tv == null -> stringResource(R.string.intro_ready_not_added)
+                                state.links.tv == Link.ONLINE -> stringResource(R.string.intro_ready_paired)
+                                state.links.rest == Link.ONLINE -> stringResource(R.string.intro_ready_connected)
+                                state.ipControlSet -> linkLabel(state.links.rest)
+                                else -> stringResource(R.string.intro_ready_paired)
+                            },
+                            ok = tv != null && (state.links.tv == Link.ONLINE || state.links.rest == Link.ONLINE || state.ipControlSet),
+                        )
                         val bar = state.devices.bar
                         DeviceRow(
                             R.drawable.ic_speaker,

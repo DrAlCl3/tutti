@@ -14,7 +14,7 @@ import kotlinx.serialization.json.booleanOrNull
 @Serializable
 data class TvDevice(
     val host: String,
-    val name: String = "BRAVIA 8",
+    val name: String = "BRAVIA TV",
     /** Learnt from the TV over IP control, for Wake-on-LAN. Not a secret, but a device identifier: never log it. */
     val mac: String? = null,
 )

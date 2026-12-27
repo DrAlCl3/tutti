@@ -54,7 +54,7 @@ fun barAlone(state: TuttiUiState): BarAlone? = barAlone(
     hasTv = state.devices.tv != null,
     hasBar = state.devices.bar != null,
     tvPowered = tvPowered(state),
-    tvLink = state.links.tvShown.link,
+    tvLink = if (state.links.rest == Link.ONLINE) Link.ONLINE else state.links.tvShown.link,
     barLink = state.links.bar,
     barOn = state.bar.isOn(TheatreFeature.POWER),
     barInput = state.bar.value(TheatreFeature.INPUT),

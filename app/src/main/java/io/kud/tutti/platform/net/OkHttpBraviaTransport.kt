@@ -89,7 +89,7 @@ class OkHttpBraviaTransport internal constructor(
                 val pin = trust.expected ?: observedKeyPin
                 leaf != null && pin != null && pin.matches(leaf)
             }
-            .connectTimeout(4, TimeUnit.SECONDS)
+            .connectTimeout(2, TimeUnit.SECONDS)
             .readTimeout(readTimeoutMs, TimeUnit.MILLISECONDS)
             .writeTimeout(8, TimeUnit.SECONDS)
             .retryOnConnectionFailure(false)
@@ -126,24 +126,34 @@ class OkHttpBraviaTransport internal constructor(
             requireAccess()
             checkHost(host)
             val authenticated = BraviaClient.carriesCredential(headers)
-            if (useHttp && authenticated) return@withContext execute("http", path, body, headers)
+            if (useHttp) return@withContext execute("http", path, body, headers)
             try {
-                execute("https", path, body, headers).also { reply ->
+                val reply = execute("https", path, body, headers)
+                if (reply.status in 200..299) {
                     useHttp = false
-                    if (authenticated && reply.status in 200..299) persistObservedPin()
+                    if (authenticated) persistObservedPin()
+                    return@withContext reply
                 }
-            } catch (e: ConnectException) {
-                // Port 443 closed. HTTP only for a TV never pinned, and only on a request without
-                // the key: it is the probe, and HTTP sticks only once it has answered.
-                if (trust.expected != null || authenticated) throw e
-                execute("http", path, body, headers).also { useHttp = true }
+                if (!authenticated && trust.expected == null) {
+                    val httpReply = runCatching { execute("http", path, body, headers) }.getOrNull()
+                    if (httpReply != null && httpReply.status in 200..299) {
+                        useHttp = true
+                        return@withContext httpReply
+                    }
+                }
+                reply
             } catch (e: SSLException) {
                 val mismatch = generateSequence<Throwable>(e) { it.cause }.take(8).filterIsInstance<PinMismatchException>().firstOrNull()
                 if (mismatch != null) {
                     lastMismatch = mismatch.seen
                     throw CertificatePinMismatch(e)
                 }
-                throw e
+                if (trust.expected != null) throw e
+                execute("http", path, body, headers).also { useHttp = true }
+            } catch (e: IOException) {
+                // Port 443 closed, timed out, or reset. Fall back to HTTP when no HTTPS pin is expected.
+                if (trust.expected != null) throw e
+                execute("http", path, body, headers).also { useHttp = true }
             }
         }
 

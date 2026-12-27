@@ -52,7 +52,7 @@ fun controlLink(
     Owner.ANY -> ControlLink.NORMAL
     Owner.TV_EITHER -> if (ipControlOnline) ControlLink.NORMAL else controlLink(Owner.TV, tvAdded, tvShown, barAdded, barConnected, barLink)
     Owner.TV -> when {
-        !tvAdded || tvShown == Link.ONLINE -> ControlLink.NORMAL
+        !tvAdded || tvShown == Link.ONLINE || ipControlOnline -> ControlLink.NORMAL
         // ABSENT with a TV added: the loop has not started yet, which is a connect on its way.
         tvShown == Link.CONNECTING || tvShown == Link.ABSENT -> ControlLink.CONNECTING
         else -> ControlLink.UNREACHABLE

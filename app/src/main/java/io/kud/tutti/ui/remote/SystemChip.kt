@@ -69,6 +69,9 @@ fun SystemChip(state: TuttiUiState, onClick: () -> Unit, modifier: Modifier = Mo
     val tvLink = when {
         tv == null -> Link.ABSENT
         tvAsleepAlone -> Link.ONLINE
+        state.links.tvShown.link == Link.ONLINE -> Link.ONLINE
+        state.links.rest == Link.ONLINE -> Link.ONLINE
+        state.links.tvShown.link == Link.NEEDS_PAIRING && state.ipControlSet -> state.links.rest
         else -> state.links.tvShown.link
     }
     val barLink = if (bar != null) state.links.bar else Link.ABSENT

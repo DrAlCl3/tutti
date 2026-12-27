@@ -41,13 +41,24 @@ class BraviaClient(
     suspend fun discover(): BraviaResult<Capabilities> {
         // Without the PSK: discovery is auth "none", and it is the call that settles which
         // scheme the transport uses, so the key never goes out before that is known.
-        val guide = rawCall(
+        val guideBare = rawCall(
             GUIDE_PATH,
             "getSupportedApiInfo",
             listOf(buildJsonObject { putJsonArray("services") { BraviaService.entries.forEach { add(it.id) } } }),
             "1.0",
             authenticated = false,
         )
+        val guide = if ((guideBare as? BraviaResult.Failure)?.error == BraviaError.Unauthorized) {
+            rawCall(
+                GUIDE_PATH,
+                "getSupportedApiInfo",
+                listOf(buildJsonObject { putJsonArray("services") { BraviaService.entries.forEach { add(it.id) } } }),
+                "1.0",
+                authenticated = true,
+            )
+        } else {
+            guideBare
+        }
         if (guide is BraviaResult.Ok) {
             val found = BraviaParsers.supportedApiInfo(guide.value)
             if (found.isNotEmpty()) return BraviaResult.Ok(Capabilities(found, SOURCE_GUIDE).also { capabilities = it })
